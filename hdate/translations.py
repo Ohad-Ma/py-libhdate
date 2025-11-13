@@ -560,11 +560,11 @@ TRANSLATIONS = {
         },
         "Parasha": {
             "none": "none",
-            "bereshit": "בראשית",
+            "bereshit": "בְּרֵאשִׁית",
             "noach": "נח",
             "lech_lecha": "לך לך",
             "vayera": "וירא",
-            "chayei_sara": "חיי שרה",
+            "chayei_sara": "חַיֵּי שָׂרָה",
             "toldot": "תולדות",
             "vayetzei": "ויצא",
             "vayishlach": "וישלח",
